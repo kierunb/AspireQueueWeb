@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AspireQueueWeb.AppHost/AspireQueueWeb.AppHost.csproj" />
+  <Project Path="AspireQueueWeb.ServiceDefaults/AspireQueueWeb.ServiceDefaults.csproj" />
+  <Project Path="WebAppQueue/WebAppQueue.csproj" />
+</Solution>
